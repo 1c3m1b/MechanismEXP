@@ -1,0 +1,20 @@
+{
+  "samples": [
+    {
+      "id": "france",
+      "prompt": "The capital of France is",
+      "answer": "Paris"
+    },
+    {
+      "id": "germany",
+      "country": "Germany",
+      "answer": "Berlin"
+    },
+    {
+      "id": "italy",
+      "country": "Italy",
+      "answer": "Rome"
+    }
+  ]
+}
+
